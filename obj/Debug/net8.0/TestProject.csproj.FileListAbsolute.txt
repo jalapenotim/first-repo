@@ -1,0 +1,14 @@
+/Users/tjburdine/CSharpProjects/TestProject/bin/Debug/net8.0/TestProject
+/Users/tjburdine/CSharpProjects/TestProject/bin/Debug/net8.0/TestProject.deps.json
+/Users/tjburdine/CSharpProjects/TestProject/bin/Debug/net8.0/TestProject.runtimeconfig.json
+/Users/tjburdine/CSharpProjects/TestProject/bin/Debug/net8.0/TestProject.dll
+/Users/tjburdine/CSharpProjects/TestProject/bin/Debug/net8.0/TestProject.pdb
+/Users/tjburdine/CSharpProjects/TestProject/obj/Debug/net8.0/TestProject.GeneratedMSBuildEditorConfig.editorconfig
+/Users/tjburdine/CSharpProjects/TestProject/obj/Debug/net8.0/TestProject.AssemblyInfoInputs.cache
+/Users/tjburdine/CSharpProjects/TestProject/obj/Debug/net8.0/TestProject.AssemblyInfo.cs
+/Users/tjburdine/CSharpProjects/TestProject/obj/Debug/net8.0/TestProject.csproj.CoreCompileInputs.cache
+/Users/tjburdine/CSharpProjects/TestProject/obj/Debug/net8.0/TestProject.dll
+/Users/tjburdine/CSharpProjects/TestProject/obj/Debug/net8.0/refint/TestProject.dll
+/Users/tjburdine/CSharpProjects/TestProject/obj/Debug/net8.0/TestProject.pdb
+/Users/tjburdine/CSharpProjects/TestProject/obj/Debug/net8.0/TestProject.genruntimeconfig.cache
+/Users/tjburdine/CSharpProjects/TestProject/obj/Debug/net8.0/ref/TestProject.dll
